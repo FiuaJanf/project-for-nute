@@ -1,0 +1,6 @@
+{
+  "source": "outputs\\target_probe\\binary_nute_611_v10_pl1_overfit_control\\overfit_control_train_val_test_predictions.csv",
+  "summary_csv": "outputs\\topk_screening_611\\topk_bottomk_screening_summary.csv",
+  "figure": "outputs\\topk_screening_611\\topk_bottomk_screening.png",
+  "markdown": "outputs\\topk_screening_611\\TOPK_BOTTOMK_SCREENING_611.md"
+}

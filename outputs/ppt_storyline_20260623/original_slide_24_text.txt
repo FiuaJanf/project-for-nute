@@ -1,0 +1,42 @@
+华中农业大学
+---SHAPE---
+NUtE image phenotyping
+---SHAPE---
+结论：图像可用于 NUtE 高/低初筛，但不能替代实测
+---SHAPE---
+存在排序信号
+---SHAPE---
+R² 0.188 / Spearman 0.455
+---SHAPE---
+连续回归不强，但方向一致
+---SHAPE---
+high/low 可用于初筛
+---SHAPE---
+0.687；两端 0.742-0.744
+---SHAPE---
+高置信 repeated 约 0.70
+---SHAPE---
+未见品种仍有正相关
+---SHAPE---
+未见品种 Acc 0.674
+---SHAPE---
+score 与真实 NUtE 仍正相关
+---SHAPE---
+边界清楚
+---SHAPE---
+不替代实测
+---SHAPE---
+0N/LN 与中间材料仍较难
+---SHAPE---
+局限
+---SHAPE---
+连续 R² 不高、0N/LN 较难，多图聚合也未超过 V10/PL1 单图；当前更适合高/低潜力筛查。
+---SHAPE---
+下一步
+---SHAPE---
+扩充多时期与田间背景数据；强化小区级聚合；结合更多生理与产量指标。
+---SHAPE---
+成员贡献
+详见前一页；A-F 为姓名占位。
+---SHAPE---
+THANKS

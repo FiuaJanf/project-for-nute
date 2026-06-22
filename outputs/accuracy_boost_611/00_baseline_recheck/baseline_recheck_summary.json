@@ -1,0 +1,11 @@
+{
+  "input_predictions": "outputs\\target_probe\\binary_nute_611_v10_pl1_overfit_control\\overfit_control_train_val_test_predictions.csv",
+  "test_accuracy": 0.6870967741935484,
+  "test_balanced_accuracy": 0.6913091590057883,
+  "test_auc": 0.7272940074906367,
+  "train_auc": 0.7212938171073227,
+  "val_auc": 0.6499253779767697,
+  "train_val_auc_gap": 0.07136843913055291,
+  "leaking_group_count": 0,
+  "test_confusion_matrix": "[[236, 120], [74, 190]]"
+}

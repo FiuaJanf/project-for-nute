@@ -1,0 +1,43 @@
+{
+  "v10_features": "outputs\\target_probe\\nute_v10_pl1_enhanced_global_selection\\_feature_cache\\features__view_v10__plant_1__seed_42.csv",
+  "allviews_features": "outputs\\unet_feature_cache\\threshold_plus_unet_continued_t052_s256_allviews_features.csv",
+  "splits_dir": "outputs\\splits\\nute_6_11_75_15_10",
+  "output_dir": "outputs\\accuracy_boost_longrun_611",
+  "seed": 611,
+  "quick": false,
+  "n_repeats": 10,
+  "started_at": "2026-06-21 15:31:35",
+  "status": "complete",
+  "completed_at": "2026-06-21 15:32:50",
+  "candidate_count": 26,
+  "best_model_search": "random_forest_700_sqrt_leaf5",
+  "best_model_search_val_auc": 0.6805054024246161,
+  "best_model_search_test_accuracy": 0.6548387096774193,
+  "best_model_search_test_auc": 0.7217662388619737,
+  "group_score_aggregation": {
+    "status": "ok",
+    "summary_path": "outputs\\accuracy_boost_longrun_611\\01_group_level_longrun\\image_score_aggregation\\group_aggregation_summary.csv",
+    "best_row": {
+      "source": "v10_pl1_main_baseline",
+      "feature_set": "hand_701_v10_pl1",
+      "unit": "group_level",
+      "agg_method": "single_image",
+      "threshold_policy": "default_0p5",
+      "folds": 5,
+      "n_mean": 124.0,
+      "n_std": 0.0,
+      "accuracy_mean": 0.6870967741935484,
+      "accuracy_std": 0.0036065612540319,
+      "balanced_accuracy_mean": 0.6913247749681446,
+      "balanced_accuracy_std": 0.0041329097685072,
+      "macro_f1_mean": 0.6853630507156925,
+      "macro_f1_std": 0.0034542989656952,
+      "auc_mean": 0.7275592192081695,
+      "auc_std": 0.0090088754324014,
+      "positive_rate_mean": 0.4258064516129032,
+      "positive_rate_std": 0.0036065612540319,
+      "mean_images_per_group_mean": 1.0,
+      "mean_images_per_group_std": 0.0
+    }
+  }
+}

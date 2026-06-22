@@ -1,0 +1,16 @@
+{
+  "features_csv": "outputs\\target_probe\\nute_v10_pl1_enhanced_global_selection\\_feature_cache\\features__view_v10__plant_1__seed_42.csv",
+  "splits_dir": "outputs\\splits\\nute_6_11_75_15_10",
+  "baseline_predictions": "outputs\\target_probe\\binary_nute_611_v10_pl1_overfit_control\\overfit_control_train_val_test_predictions.csv",
+  "output_dir": "outputs\\accuracy_boost_611",
+  "seed": 611,
+  "quick": false,
+  "started_at": "2026-06-21 14:33:01",
+  "status": "complete",
+  "completed_at": "2026-06-21 14:45:09",
+  "best_model": "select200_svm_linear_c0p05",
+  "best_val_auc": 0.6619633294086952,
+  "best_test_accuracy": 0.6758064516129032,
+  "best_test_auc": 0.7063623171864603,
+  "summary_only_regenerated": true
+}

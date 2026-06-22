@@ -1,0 +1,16 @@
+{
+  "target_column": "NUtE",
+  "rows": 1245,
+  "features": 701,
+  "all_features": 701,
+  "feature_set": "all",
+  "model_name": "extra_trees",
+  "view": "V10",
+  "plant": "1",
+  "training_metrics_sanity_check": {
+    "mae": 0.677830196723302,
+    "rmse": 1.2237039392178983,
+    "r2": 0.9696878702621127
+  },
+  "model_bundle": "outputs\\final_models\\nute_611_v10_pl1_extra_trees\\model_bundle.joblib"
+}

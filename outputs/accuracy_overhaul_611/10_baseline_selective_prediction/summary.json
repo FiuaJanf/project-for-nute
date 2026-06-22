@@ -1,0 +1,33 @@
+{
+  "input_predictions": "outputs\\target_probe\\binary_nute_611_v10_pl1_overfit_control\\overfit_control_train_val_test_predictions.csv",
+  "model": "select80_svm_linear_c0p1",
+  "mode": "median_all",
+  "thresholding": "confidence cutoff is chosen on validation split per fold, then applied to test split",
+  "full_test_metrics": {
+    "selected_n": 620,
+    "accuracy": 0.6870967741935484,
+    "balanced_accuracy": 0.6913091590057883,
+    "macro_f1": 0.6853648073160268,
+    "auc": 0.7272940074906367,
+    "pred_high_precision": 0.6129032258064516,
+    "pred_low_precision": 0.7612903225806451,
+    "selected_true_high_rate": 0.4258064516129032,
+    "mean_true_nute": 36.75017338410869
+  },
+  "best_accuracy_row": {
+    "target_coverage": 0.4,
+    "actual_coverage": 0.44193548387096776,
+    "test_n_total": 620.0,
+    "selected_n": 274.0,
+    "accuracy": 0.7591240875912408,
+    "balanced_accuracy": 0.7604116674665387,
+    "macro_f1": 0.7590085287846482,
+    "auc": 0.7612648642883805,
+    "pred_high_precision": 0.7278911564625851,
+    "pred_low_precision": 0.7952755905511811,
+    "selected_true_high_rate": 0.4854014598540146,
+    "mean_true_nute": 37.61118584941924,
+    "mean_fold_accuracy": 0.7596485508187636,
+    "std_fold_accuracy": 0.023802231751026418
+  }
+}

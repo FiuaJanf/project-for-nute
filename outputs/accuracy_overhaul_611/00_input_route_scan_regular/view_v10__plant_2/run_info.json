@@ -1,0 +1,25 @@
+{
+  "features_csv": "D:\\111课程实验\\outputs\\experiments\\leaf_nitrogen_concentration\\_feature_cache\\features__view_v10__plant_2__limit_all__seed_42.csv",
+  "splits_dir": "D:\\111课程实验\\outputs\\splits\\nute_6_11_75_15_10",
+  "output_dir": "D:\\111课程实验\\outputs\\accuracy_overhaul_611\\00_input_route_scan_regular\\view_v10__plant_2",
+  "targets": [
+    "NUtE"
+  ],
+  "modes": [
+    "median_all",
+    "extreme_33",
+    "extreme_25"
+  ],
+  "cohorts": [
+    "all"
+  ],
+  "models": [
+    "select80_svm_linear_c0p1",
+    "select80_svm_rbf_c0p1",
+    "select80_logistic_l2_c0p1",
+    "extra_trees_500_leaf3",
+    "hist_gbdt_regularized"
+  ],
+  "feature_count": 106,
+  "elapsed_seconds": 27.21346378326416
+}

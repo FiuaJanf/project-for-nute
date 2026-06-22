@@ -1,0 +1,15 @@
+{
+  "model": "calibrated_fold_ensemble",
+  "target_column": "Leaf nitrogen concentration",
+  "feature_set": "all",
+  "feature_count": 396,
+  "component_models": [
+    "extra_trees_calibrated",
+    "gradient_boosting_calibrated",
+    "random_forest_calibrated",
+    "hybrid_vote_calibrated",
+    "hybrid_vote_calibrated"
+  ],
+  "source_fold_root": "outputs\\optimization\\calibration_candidate\\view_r3__plant_1__feature_all",
+  "bundle": "outputs\\final_models\\leaf_nitrogen_r3_pl1_calibrated_fold_ensemble\\model_bundle.joblib"
+}

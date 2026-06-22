@@ -1,0 +1,21 @@
+﻿task,feature_method,feature_count,model,folds,leaking_group_count,params,train_n,train_positive_rate,train_accuracy,train_balanced_accuracy,train_macro_f1,train_roc_auc,train_recall_low,train_recall_high,val_n,val_positive_rate,val_accuracy,val_balanced_accuracy,val_macro_f1,val_roc_auc,val_recall_low,val_recall_high,test_n,test_positive_rate,test_accuracy,test_balanced_accuracy,test_macro_f1,test_roc_auc,test_recall_low,test_recall_high,train_val_auc_gap,train_test_auc_gap,notes,tail_fraction_per_side,coverage
+tail50,extreme_screening,701,select200_svm_linear_c0p05,5,0,"Pipeline(steps=[('imputer', SimpleImputer(strategy='median')),
+                ('select', SelectKBest(k=200)), ('scaler', StandardScaler()),
+                ('model',
+                 SVC(C=0.05, class_weight='balanced', kernel='linear',
+                     probability=True, random_state=611))])",935.2,0.5,0.6849942348871686,0.6849942348871686,0.6849858154604858,0.7665588958139372,0.6839272314647047,0.6860612383096323,185.8,0.497355109119815,0.6545107674519439,0.6548516802251312,0.6541449185082859,0.6619633294086952,0.658350866563854,0.6513524938864083,124.0,0.4258064516129032,0.6758064516129032,0.6795718148594843,0.673883513442105,0.7063623171864603,0.6544992175273865,0.704644412191582,0.10459556640524204,0.06019657862747696,exploratory; selected by validation only,0.5,1.0
+tail40,extreme_screening,701,select200_svm_linear_c0p05,5,0,"Pipeline(steps=[('imputer', SimpleImputer(strategy='median')),
+                ('select', SelectKBest(k=200)), ('scaler', StandardScaler()),
+                ('model',
+                 SVC(C=0.05, class_weight='balanced', kernel='linear',
+                     probability=True, random_state=611))])",749.2,0.5,0.7287850267379679,0.7287850267379679,0.7286209266269078,0.8120034439239836,0.7047614973262031,0.7528085561497326,149.0,0.4954494979017071,0.6774426264580743,0.6779358362624492,0.6769098121469701,0.7114435576999529,0.656722845704839,0.6991488268200597,94.2,0.40969028826355525,0.6941932624113475,0.6989106496840771,0.6908621107977598,0.7288315856159245,0.6725324675324675,0.7252888318356868,0.10055988622403067,0.08317185830805907,exploratory; selected by validation only,0.4,1.0
+tail30,extreme_screening,701,select200_svm_linear_c0p05,5,0,"Pipeline(steps=[('imputer', SimpleImputer(strategy='median')),
+                ('select', SelectKBest(k=200)), ('scaler', StandardScaler()),
+                ('model',
+                 SVC(C=0.05, class_weight='balanced', kernel='linear',
+                     probability=True, random_state=611))])",561.2,0.5,0.7548144382308082,0.7548144382308083,0.7547409884429847,0.8501126755548917,0.7391255719369598,0.7705033045246568,113.0,0.4984278267249841,0.7262193699037607,0.7264719173180778,0.7259144028616534,0.7462637274265947,0.711755901374388,0.7411879332617674,74.6,0.42915636167258375,0.7291798713572325,0.735601419244712,0.7281581823575537,0.7271509080350544,0.6899528384894239,0.78125,0.10384894812829693,0.12296176751983723,exploratory; selected by validation only,0.3,1.0
+tail25,extreme_screening,701,select200_svm_linear_c0p05,5,0,"Pipeline(steps=[('imputer', SimpleImputer(strategy='median')),
+                ('select', SelectKBest(k=200)), ('scaler', StandardScaler()),
+                ('model',
+                 SVC(C=0.05, class_weight='balanced', kernel='linear',
+                     probability=True, random_state=611))])",468.0,0.5,0.7636752136752137,0.7636752136752136,0.7634579648893363,0.8551775147928993,0.7341880341880342,0.7931623931623932,96.8,0.48778247004922354,0.7278239794712089,0.7283458752401654,0.7273048362623482,0.7331253103317634,0.704932964638847,0.7517587858414835,57.0,0.4769916788204032,0.7302130089819652,0.7348401153907271,0.7292993347779752,0.7380365240988155,0.6447465437788018,0.8249336870026525,0.12205220446113585,0.11714099069408379,exploratory; selected by validation only,0.25,1.0

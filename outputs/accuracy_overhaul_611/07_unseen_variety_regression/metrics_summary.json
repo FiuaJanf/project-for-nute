@@ -1,0 +1,43 @@
+{
+  "target": "NUtE",
+  "view": "V10",
+  "plant": "1",
+  "rows": 1245,
+  "varieties": 200,
+  "features": 701,
+  "n_repeats": 10,
+  "test_variety_ratio": 0.2,
+  "val_variety_ratio": 0.15,
+  "main_model_test_summary": {
+    "model": "extra_trees",
+    "split": "test",
+    "repeats": 10,
+    "mae_mean": 4.948682779508658,
+    "mae_std": 0.2791164966309493,
+    "rmse_mean": 6.370604031680912,
+    "rmse_std": 0.3422142172659028,
+    "r2_mean": 0.16960366587093798,
+    "r2_std": 0.03975220605840127,
+    "pearson_mean": 0.418657102790985,
+    "pearson_std": 0.03983754898244026,
+    "spearman_mean": 0.4272042609458861,
+    "spearman_std": 0.04484740074310178,
+    "level_accuracy_mean": 0.42881944625867563,
+    "level_accuracy_std": 0.029438835202607518,
+    "within_1_accuracy_mean": 0.9415550137778796,
+    "within_1_accuracy_std": 0.019346336908055664,
+    "qwk_mean": 0.3212566399055479,
+    "qwk_std": 0.043004806948172755,
+    "extreme_accuracy_mean": 0.354320416928265,
+    "extreme_accuracy_std": 0.029199685477788225,
+    "high_low_pred_separation_mean": 2.9252534764614118,
+    "high_low_pred_separation_std": 0.30619009925796403
+  },
+  "max_leakage_overlap": 0,
+  "outputs": {
+    "predictions": "outputs\\accuracy_overhaul_611\\07_unseen_variety_regression\\predictions.csv",
+    "metrics_summary": "outputs\\accuracy_overhaul_611\\07_unseen_variety_regression\\metrics_summary.csv",
+    "split_summary": "outputs\\accuracy_overhaul_611\\07_unseen_variety_regression\\split_summary.csv",
+    "report": "outputs\\accuracy_overhaul_611\\07_unseen_variety_regression\\NUTE_UNSEEN_VARIETY_CHECK.md"
+  }
+}

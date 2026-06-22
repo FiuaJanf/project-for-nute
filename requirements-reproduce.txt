@@ -1,0 +1,17 @@
+numpy
+pandas
+scikit-learn
+opencv-python
+matplotlib
+joblib
+torch
+torchvision
+Pillow
+openpyxl
+
+# Optional exploration dependencies, not needed for the final two reproduced results:
+# xgboost
+# lightgbm
+# catboost
+# flaml
+# tabpfn

@@ -1,0 +1,42 @@
+{
+  "features_csv": "D:\\111课程实验\\outputs\\target_probe\\nute_v10_pl1_enhanced_global_selection\\_feature_cache\\features__view_v10__plant_1__seed_42.csv",
+  "splits_dir": "D:\\111课程实验\\outputs\\splits\\nute_6_11_75_15_10",
+  "output_dir": "D:\\111课程实验\\outputs\\target_probe\\binary_nute_611_v10_pl1_overfit_control",
+  "targets": [
+    "NUtE"
+  ],
+  "modes": [
+    "median_all",
+    "extreme_33",
+    "extreme_25"
+  ],
+  "cohorts": [
+    "all"
+  ],
+  "models": [
+    "select50_svm_rbf_c0p1",
+    "select50_svm_rbf_c0p3",
+    "select80_svm_rbf_c0p1",
+    "select80_svm_rbf_c0p3",
+    "select80_svm_rbf_c0p6",
+    "select120_svm_rbf_c0p1",
+    "select120_svm_rbf_c0p3",
+    "select120_svm_rbf_c0p6",
+    "select160_svm_rbf_c0p3",
+    "select160_svm_rbf_c0p6",
+    "select200_svm_rbf",
+    "select80_svm_linear_c0p1",
+    "select120_svm_linear_c0p1",
+    "select80_logistic_l2_c0p1",
+    "select120_logistic_l2",
+    "select160_logistic_l2_c0p2",
+    "extra_trees_500",
+    "extra_trees_500_leaf3",
+    "extra_trees_500_leaf5",
+    "random_forest_500_leaf3",
+    "random_forest_500_leaf5",
+    "hist_gbdt_regularized"
+  ],
+  "feature_count": 701,
+  "elapsed_seconds": 216.42538738250732
+}

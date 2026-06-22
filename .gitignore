@@ -1,0 +1,78 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+.venv/
+venv/
+env/
+
+# Large/raw data and generated experiment artifacts
+outputs/
+image/
+重复一/
+_torch_cache/
+build/
+dist/
+.codex/
+web_gpt_upload_611/
+web_gpt_upload_611_learning_pack/
+classmate/
+
+# Generated report render previews
+deliverables/rendered_report*/
+
+# Generated binary deliverables; force-add final copies only if needed.
+deliverables/*.pptx
+deliverables/*.docx
+
+# Model/checkpoint/cache binaries
+*.joblib
+*.pt
+*.pth
+*.rar
+*.zip
+
+重复一.rar
+
+# Local presentation scratch/export files
+*.pptx
+*.ppt
+ppt+photos.compressed_tmp.pptx
+~$*.pptx
+~$*.xlsx
+
+# Open-source privacy guardrails: lab data, generated results, and real images
+sample_images/
+reports/
+deliverables/
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+
+# Private working repository allowlist.
+# This copy is intended for the private repository only; do not copy this block
+# back to the public repository.
+!image/
+!image/**
+!outputs/
+!outputs/**
+!sample_images/
+!sample_images/**
+!reports/
+!reports/**
+!deliverables/
+!deliverables/**
+!*.xlsx
+!*.xls
+!*.xlsm
+!*.csv
+!*.tsv
+!*.joblib
+!*.png
+!*.jpg
+!*.jpeg
+华农主题ppt模板.pptx
+同学ppt截图.jpg
